@@ -51,3 +51,4 @@ Rules:
 6. Input `id` (threat), `status`, `modelType`, and `isai` are not written. New threats are recorded in the review as `status: Open`, `isai: true`.
 7. `version` is `"1.0"`. No other top-level keys.
 8. Order entries by process id as in the input, then kept and revised threats before new ones.
+9. `description` and `mitigation` are each **at most 2000 characters** (Threat Dragon import limit: `must NOT have more than 2000 characters`). Aim for 1900 or fewer. This also applies to kept threats copied from the input: when an input description is too long, shorten it and record the threat as **revised** ("description shortened to fit the 2000-character limit").

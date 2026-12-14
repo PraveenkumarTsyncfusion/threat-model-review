@@ -22,13 +22,14 @@ N. The secure result is <expected safe behavior>.
 ```
 
 Rules:
+- **Keep the whole description to 1900 characters or fewer.** Threat Dragon rejects an import when a description is longer than 2000 characters (`must NOT have more than 2000 characters`), and the 100-character margin covers escaping differences. Count the characters before writing the threat. If it is too long, shorten the Threat paragraph first (cite each line once, drop repeated context), then merge replication steps. Never drop the last two steps.
 - Cite the code that makes the threat real. A threat without code evidence is not added.
 - Replication steps are safe: test tenant only, one request at a time, stop on 5xx or service degradation.
 - Always end with the vulnerable condition and the secure result.
 
 ## Mitigation
 
-One paragraph. Name the specific fix in this codebase (the method, validator, or middleware to change, with file:line). Then list supporting controls. No generic advice without a concrete action.
+One paragraph. Name the specific fix in this codebase (the method, validator, or middleware to change, with file:line). Then list supporting controls. No generic advice without a concrete action. Keep it to 1900 characters or fewer, for the same Threat Dragon limit.
 
 ## Severity Scale
 

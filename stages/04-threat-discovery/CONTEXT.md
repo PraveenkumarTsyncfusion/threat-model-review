@@ -37,6 +37,7 @@ Verify each marked threat against the code and add missing threats for each endp
 | STRIDE coverage | All six categories recorded per endpoint as "applies" or "not applicable" with a reason |
 | Scope | Threats only on endpoint processes |
 | No duplicates | No two threats on one endpoint describe the same weakness |
+| Length | Every new or revised description is 1900 characters or fewer. Any kept input description over 2000 is changed to revise and shortened |
 
 ## Outputs
 

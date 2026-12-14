@@ -17,7 +17,7 @@ Write code-grounded mitigations and produce the final threats JSON.
 
 1. For each kept, revised, and new threat, write or update the mitigation using the mitigation format.
 2. Build the output JSON following every rule in "Output Contract". Leave out rejected threats.
-3. Validate: the file parses as JSON, the top level has only `version` and `threats`, every `data.id` exists in the input `processes[]` and is an endpoint process, every `category` and `severity` is an allowed value.
+3. Validate: the file parses as JSON, the top level has only `version` and `threats`, every `data.id` exists in the input `processes[]` and is an endpoint process, every `category` and `severity` is an allowed value, and every `description` and `mitigation` is 2000 characters or fewer (`len(value) <= 2000`). Report the length of every entry. If any is over the limit, shorten it following `shared/threat-writing-style.md` and validate again. Do not save an output that fails this check.
 4. Write the change log.
 5. Run the audit, then save both files to `output/`.
 
@@ -27,6 +27,7 @@ Write code-grounded mitigations and produce the final threats JSON.
 |-------|---------------|
 | JSON valid | Output parses with PowerShell `ConvertFrom-Json` or Python `json.load` |
 | Contract | Every rule in "Output Contract" holds |
+| Field length | Every `description` and `mitigation` is 2000 characters or fewer (Threat Dragon import limit) |
 | Completeness | Count of output entries equals kept + revised + new in the threat review |
 | Mitigations | Every mitigation names a concrete fix with file:line |
 

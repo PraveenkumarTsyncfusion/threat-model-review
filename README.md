@@ -1,0 +1,2 @@
+The Threat Model Review Agent is an AI-powered security analysis agent designed to validate and enhance existing threat models using Data Flow Diagram (DFD) information and application source code.
+The agent accepts an existing threat model in JSON format, analyzes each process and its associated endpoints, validates the identified threats against the actual source code, and discovers potential missing security threats.
